@@ -337,7 +337,7 @@ const PORTS = [
   { status: "community", name: "Larafrick", lang: "Brainfuck", creator: "therecluse26", repo: "therecluse26/larafrick", why: "Laravel reimagined in idiomatic Brainf*ck. Eight commands, no strings." },
   { status: "community", name: "Laravel PowerShell", lang: "PowerShell 7", creator: "rzwibowo", repo: "rzwibowo/lapow", why: "Bash's enterprise cousin. Every request deserves a new runspace." },
   { status: "community", name: "Laravel for ASP", lang: "VBScript (Classic ASP)", creator: "ycs77", repo: "ycs77/laravel-asp", why: "Server-side includes were a module system all along." },
-  { status: "community", name: "Laravel BASIC", lang: "BASIC (bwBASIC)", creator: "dcarrero", repo: "dcarrero/laravel-basic", why: "Routes are DATA statements, controllers are GOSUBs and the HTTP server is socat. Passes its tests, which is more than BASIC ever promised." },
+  { status: "community", name: "Laravel BASIC", lang: "BASIC", creator: "dcarrero", repo: "dcarrero/laravel-basic", why: "Routes are DATA statements, controllers are GOSUBs and the HTTP server is socat. Passes its tests, which is more than BASIC ever promised." },
   { status: "community", name: "Laravel SAKO", lang: "SAKO (ZAM-41)", creator: "mblajek", repo: "mblajek/laravel.sako", why: "Polish autocode from 1959. Eloquent's save() means PISZ NA BEBEN, “write to drum”. Persistence is finally physical." },
 
   { status: "scripture", name: "COBOL on Wheelchair", lang: "COBOL", creator: "azac", repo: "azac/cobol-on-wheelchair" },
@@ -710,7 +710,7 @@ const ROADMAP = [
   const bars = (heights) => `<svg viewBox="0 0 200 140" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">${heights.map((h, i) => `<g transform="translate(${30 + i * 34} ${140 - h})"><rect width="26" height="${h}" fill="rgba(255,255,255,.18)"/><rect width="26" height="6" fill="rgba(255,255,255,.6)"/></g>`).join("")}</svg>`;
   const figs = [
     ["Community implementations", community.length, "Implementations.", `Plus ${heirs.length} official ports and the original.`, [20, 40, 64, 92, 124]],
-    ["Languages covered", langCount.size, "Languages covered.", "COBOL three times, Brainfuck and C twice, for redundancy.", [30, 30, 72, 72, 112]],
+    ["Languages covered", langCount.size, "Languages covered.", "COBOL three times, BASIC, Brainfuck and C twice, for redundancy.", [30, 30, 72, 72, 112]],
     ["Time to ship a new port", "~1", "Evening per port.", "Times anyone asked for it: 0.", [112, 72, 42, 20, 8]],
   ];
   $("#figs").innerHTML = figs.map(([label, n, cap, sub, h]) => `
@@ -722,7 +722,7 @@ const ROADMAP = [
   // ---- Comparison table (README numbers; implementation counts from data) ---------------------
   const rows = [
     ["Implementations", heirs.length, community.length, 1],
-    ["Languages covered", new Set(heirs.map((p) => p.lang)).size, `${langCount.size}<small>COBOL three times, Brainfuck and C twice, for redundancy</small>`, 1],
+    ["Languages covered", new Set(heirs.map((p) => p.lang)).size, `${langCount.size}<small>COBOL three times, BASIC, Brainfuck and C twice, for redundancy</small>`, 1],
     ["Time to ship a new port", "Undisclosed", "~1 evening", "N/A"],
     ["Times anyone asked for it", "Debatable", "0", "Millions"],
     ["Removed from Reddit", "No", "Yes", "No"],
