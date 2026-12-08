@@ -110,6 +110,7 @@ The community's response. Written faster than the comment threads about the offi
 | Larafrick | Brainfuck | [@therecluse26](https://github.com/therecluse26) | [therecluse26/larafrick](https://github.com/therecluse26/larafrick) | Laravel reimagined in idiomatic Brainf*ck. Eight commands, no strings. |
 | Laravel PowerShell | PowerShell 7 | [@rzwibowo](https://github.com/rzwibowo) | [rzwibowo/lapow](https://github.com/rzwibowo/lapow) | Bash's enterprise cousin. Every request deserves a new runspace. |
 | Laravel for ASP | VBScript (Classic ASP) | [@ycs77](https://github.com/ycs77) | [ycs77/laravel-asp](https://github.com/ycs77/laravel-asp) | Server-side includes were a module system all along. |
+| Laravel BASIC | BASIC (bwBASIC) | [@dcarrero](https://github.com/dcarrero) | [dcarrero/laravel-basic](https://github.com/dcarrero/laravel-basic) | Routes are DATA statements, controllers are GOSUBs and the HTTP server is socat. Passes its tests, which is more than BASIC ever promised. |
 | Laravel SAKO | SAKO (ZAM-41) | [@mblajek](https://github.com/mblajek) | [mblajek/laravel.sako](https://github.com/mblajek/laravel.sako) | Polish autocode from 1959. Eloquent's save() means PISZ NA BEBEN, “write to drum”. Persistence is finally physical. |
 
 Some of these are working frameworks. Some are partial implementations. Some are experiments. Some are jokes.
